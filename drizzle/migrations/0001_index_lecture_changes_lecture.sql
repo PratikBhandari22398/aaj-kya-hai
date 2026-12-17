@@ -1,0 +1,1 @@
+create index lecture_changes_lecture_class_idx on public.lecture_changes (lecture_id, class_id);

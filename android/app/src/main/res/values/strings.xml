@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Aaj Kya Hai?</string>
+    <string name="title_activity_main">Aaj Kya Hai?</string>
+    <string name="package_name">com.aajkyahai.app</string>
+    <string name="custom_url_scheme">com.aajkyahai.app</string>
+</resources>
